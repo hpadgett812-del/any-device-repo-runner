@@ -1,10 +1,6 @@
-# Contributing to Android Repo Runner
+# Contributing
 
-We'd love your help to make this the best resource for on-device mobile developers!
-
-## How to Contribute
-1. Fork this repository.
-2. Create a new branch (`git checkout -b feature/optimize-local-vscode`).
-3. Add your scripts or Markdown guides.
-4. Test it directly on your Android device.
-5. Submit a Pull Request!
+We want this to work on *everything*. Got an old Windows Phone? A jailbroken Kindle? If you can get a terminal running, we want a guide for it!
+1. Fork it.
+2. Add your OS-specific setup script (`scripts/setup_your_os.sh`).
+3. PR it.

@@ -1,43 +1,39 @@
-# 📱 Android Repo Runner: Local Codespace
+# 🌐 Any-Device Repo Runner: Local Codespace
 
-Welcome to **Android Repo Runner**! This repository provides tools and guides for cloning, running, and testing GitHub repositories directly on your Android device.
+Welcome to **Any-Device Repo Runner**! This repository provides tools and guides for cloning, running, and testing GitHub repositories directly on **any** mobile device or lightweight OS—including Android, iOS/iPadOS, and ChromeOS.
 
-## 🚀 The Goal: "Codespaces", but running locally on your phone hardware
-Instead of relying on cloud servers, this setup turns your phone into its own self-hosted development environment. You get the full **Visual Studio Code** experience running in your mobile browser, powered entirely by your phone's processor and memory.
+## 🚀 The Goal: "Codespaces", but running locally on your hardware
+Instead of relying on cloud servers, this setup turns your phone, tablet, or Chromebook into its own self-hosted development environment. You get the full **Visual Studio Code** experience running locally in your browser, powered entirely by your device's processor.
 
-## 🛠️ How it Works
-We use **Termux** as the Linux backend and **code-server** to host a local instance of VS Code accessible on your device at `http://localhost:8080`.
+## 🛠️ Supported Devices & Setup Guides
 
-### Step 1: Prepare the Environment
-1. **Install Termux** from F-Droid (Do not use the Google Play Store version, it is outdated).
-2. Open Termux and clone this repo:
-   ```bash
-   pkg install git -y
-   git clone https://github.com/yourusername/android-repo-runner.git
-   cd android-repo-runner
-   ```
+### 📱 Android (via Termux)
+We use **Termux** as the Linux backend.
+1. Install Termux from F-Droid.
+2. Clone this repo: `git clone https://github.com/yourusername/any-device-repo-runner.git`
+3. Run setup: `bash scripts/setup_android_termux.sh`
 
-### Step 2: Install the Local "Codespace" (code-server)
-Run our automated setup script to install dependencies and the local VS Code server:
-```bash
-bash scripts/setup_local_codespace.sh
-```
+### 🍏 iOS / iPadOS (via iSH)
+We use **iSH** (an Alpine Linux emulator for iOS).
+1. Install **iSH** from the App Store.
+2. Clone this repo: `git clone https://github.com/yourusername/any-device-repo-runner.git`
+3. Run setup: `sh scripts/setup_ios_ish.sh`
+*(Note: iOS memory restrictions apply. Best for lightweight Node/Python testing).*
 
-### Step 3: Launch your Local Environment
-To start the VS Code environment on your phone, run:
+### 💻 ChromeOS (via Linux Environment / Crostini)
+We use the built-in Debian Linux container.
+1. Enable "Linux development environment" in ChromeOS settings.
+2. Open the Terminal and clone this repo.
+3. Run setup: `bash scripts/setup_chromeos.sh`
+
+## 💻 Launching your Local Environment
+For environments supporting `code-server` (Android, ChromeOS, Linux/macOS):
 ```bash
 bash scripts/start_codespace.sh
 ```
-1. Open your Android web browser (Chrome, Firefox, etc.).
+1. Open your web browser.
 2. Navigate to `http://localhost:8080`.
-3. Enter the password shown in your Termux terminal.
-4. *Pro-Tip: Tap "Add to Home Screen" in your browser to make your local Codespace behave like a full-screen, native Android app!*
-
-## 🧪 Testing Other Repos
-Once inside your local VS Code environment, you can open the built-in terminal and run your code directly:
-* **Python**: `python script.py`
-* **Node.js**: `npm install && npm start`
-* **C/C++**: `clang file.c -o out && ./out`
+3. Check the terminal for your password.
 
 ## 🤝 Contributing
-Have ideas to optimize local execution or add new language support? Check out `CONTRIBUTING.md`!
+Want to add a tutorial for a new OS (like Windows via WSL) or optimize a package manager? Check out `CONTRIBUTING.md`!

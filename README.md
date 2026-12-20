@@ -9,7 +9,7 @@ Instead of relying on cloud servers, this setup turns your phone, tablet, or Chr
 
 ### 📱 Android (via Termux)
 1. Install Termux from F-Droid.
-2. Clone this repo: `git clone https://github.com/yourusername/any-device-repo-runner.git`
+2. Clone this repo: `git clone https://github.com/hpadgett812-del/any-device-repo-runner.git`
 3. Run setup: `bash scripts/setup_android_termux.sh`
 
 ### 💻 ChromeOS (via Linux Environment)

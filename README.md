@@ -36,5 +36,10 @@ If you want to use your Chromebook's large screen and keyboard to write code, bu
 3. The terminal will print your phone's IP address.
 4. On your Chromebook, open the browser and type `http://<YOUR_PHONE_IP>:8080`.
 
+The command to get stuff like the passcode.
+```bash
+cat ~/.config/code-server/config.yaml
+```
+
 ## 🤝 Contributing
 Want to add a tutorial for a new OS? Check out `CONTRIBUTING.md`!
